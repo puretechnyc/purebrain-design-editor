@@ -1,0 +1,4 @@
+
+# Sensitive files
+backend/.env
+backend/node_modules/

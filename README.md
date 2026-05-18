@@ -1,73 +1,50 @@
-CanvasLite - Open-Source Graphic Design Tool
+# PureBrain Design Editor - Community Edition
 
-📌 Introduction
+Professional graphic design tool for content creators. Self-hosted, open-source alternative to Canva.
 
-CanvasLite is a self-hosted, open-source graphic design tool similar to Canva. It allows users to create, edit, and save custom designs with an easy-to-use interface. Built using React and Fabric.js, it provides a modern, flexible, and efficient design experience.
+## Features
 
-Features
-🎨 Drag-and-Drop Canvas Editor
-🖍️ Add and Edit Text with Custom Fonts
-🖼️ Upload and Manipulate Images
-🔺 Predefined Shapes (Rectangles, Circles, Triangles, etc.)
-😊 Sticker Library (Emojis & SVG Stickers)
-🎨 Change Object Colors and Background Colors
-🔄 Undo & Redo Actions
-🗑️ Delete Selected Objects
-💾 Save and Download Designs as PNG
-🔗 Backend API for Saving Projects
-🛠 User Authentication (Signup/Login)
+- Drag-and-drop canvas editor
+- Text editing with custom fonts
+- Image upload and manipulation
+- Predefined shapes (rectangles, circles, triangles, etc.)
+- Sticker and emoji library
+- Color customization for objects and backgrounds
+- Undo/redo support
+- Save and download designs as PNG
+- Backend API for saving projects
+- User authentication (signup/login)
 
+## Tech Stack
 
-🏗️ Tech Stack
-Frontend: React, Fabric.js, React Icons
-Backend: Node.js, Express
-Database: MongoDB
-Image Processing: Sharp
+- **Frontend:** React, Fabric.js, React Icons
+- **Backend:** Node.js, Express
+- **Database:** MongoDB
+- **Image Processing:** Sharp
 
+## Getting Started
 
-🛠️ Installation & Setup
-### 1️⃣ Clone the Repository
-git clone https://github.com/Yashwanthgouda/CanvasLite.git
-cd CanvasLite
+```bash
+# Clone the repository
+git clone https://github.com/puretechnyc/purebrain-design-editor.git
+cd purebrain-design-editor
 
-### 2️⃣ Install Dependencies
-#### Frontend:
-
+# Install frontend dependencies
 cd frontend
 npm install
+npm start
 
-
-#### Backend:
-
-cd ../backend
-npm install
-
-
-### 3️⃣ Start the Application
-#### Run Backend:
-
+# Install backend dependencies (in another terminal)
 cd backend
+npm install
+# Copy .env.example to .env and configure your MongoDB connection
 npm start
+```
 
+## License
 
-#### Run Frontend:
+See [LICENSE](LICENSE) for details.
 
-cd frontend
-npm start
+---
 
-
-
-
-📌 Future Enhancements
-
-✅ Custom Templates
-✅ Collaborative Editing
-✅ Export as PDF & SVG
-✅ More Stickers & Shapes
-✅ Dark Mode Support
-
-🤝 Contributing
-Contributions are welcome! Feel free to fork the repo, create a new branch, and submit a pull request.
-
-📃 License
-This project is licensed under the MIT License.
+Built by [Pure Marketing Group](https://puremarketing.ai) / [PureBrain](https://purebrain.ai)
